@@ -1,6 +1,6 @@
 # Scalable Web Product Duplicate Detection with MSMP-QB
 
-This repository implements a scalable duplicate product detection pipeline for heterogeneous e-commerce data across multiple Web shops, combining **Locality-Sensitive Hashing (LSH)** candidate preselection (implemented completely from scratch) with the **Multi-component Similarity Method (MSM)** and constrained single-linkage hierarchical clustering.
+This repository implements a scalable duplicate product detection pipeline for TV data across multiple Web shops, combining **Locality-Sensitive Hashing (LSH)** candidate preselection (implemented completely from scratch) with the **Multi-component Similarity Method (MSM)** and constrained single-linkage hierarchical clustering.
 
 The experiments evaluate 1,624 television product descriptions collected from four Web shops (`amazon.com`, `newegg.com`, `bestbuy.com`, and `thenerds.net`). Alongside replications of **MSM** [1], **MSMP** [2], and **MSMP+** [3], this codebase introduces **MSMP-QB**, which combines character 3-gram shingling of alphanumeric model identifiers, key-scoped canonical physical specifications, and brand-compatible LSH bucketing.
 
